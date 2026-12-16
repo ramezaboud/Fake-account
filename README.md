@@ -626,7 +626,7 @@ This project is licensed under the Apache License 2.0 — see the [LICENSE](LICE
 
 <p align="center">
 
-  <i>Built with ❤️ for detecting fake accounts</i>---
+  <i>Built with Ramez Fawzy for detecting fake accounts</i>---
 
 </p>
 
